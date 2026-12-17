@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-005521-A9C6-ProgressionFreeGuaranteeHasBoundedAdditiveGap",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "491b4aca98ef1c4364003cbb793a726ce1d847c3498bc41be101fcb837ed73c4",
+      "source": {
+        "revision": "a1dbe7828d3ae0b25e7557d00c84db8a4e4f3f9a",
+        "path": "README.md",
+        "sha256": "58d223610f7735c1afe2db6a603bb7f864b4692c1759657f4e241abf609e9f3b",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Section 7, printed page 109 (PDF page 21), second mathematical paragraph, the progression-free inequality in the sentence beginning “If this conjecture seems too optimistic”.",
+        "prior_credit": "James Riddell introduced the worst-case extremal function. Komlós, Sulyok and Szemerédi proved the constant-factor comparison."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $N$ be a positive integer and $k\\ge 3$ an integer. A nontrivial $k$-term arithmetic progression has the form $a,a+d,\\ldots,a+(k-1)d$ with integers $a$ and $d>0$. Let $R_k(N)$ be the maximum size of a subset of $\\{1,\\ldots,N\\}$ containing no such progression. Let $G_k(N)$ be the largest integer $m$ such that every set of $N$ distinct integers contains a subset of size at least $m$ with no such progression.\n\nFor every fixed integer $k\\ge 3$, do there exist a positive constant $C$ and a threshold $N_0$ such that the following inequality holds for all $N\\ge N_0$?\n\n$$G_k(N)>R_k(N)-C$$",
+          "title": "Erdős’s bounded additive gap conjecture for progression-free extremal sizes",
+          "value": "A bounded additive gap would control the absolute loss in the worst case for every fixed progression length."
+        },
+        "zh": {
+          "statement": "设 $N$ 为正整数，$k\\ge 3$ 为整数。非平凡的 $k$ 项等差数列形如 $a,a+d,\\ldots,a+(k-1)d$，其中 $a$ 和 $d$ 为整数且 $d>0$。令 $R_k(N)$ 为 $\\{1,\\ldots,N\\}$ 中不含这类数列的子集的最大基数。令 $G_k(N)$ 为能够对所有 $N$ 元整数集保证的最大基数 $m$，即每个这样的集合都含有一个基数至少为 $m$ 且不含这类数列的子集。\n\n对每个固定的整数 $k\\ge 3$，是否存在正数常量 $C$ 和阈值 $N_0$，使下列不等式对所有 $N\\ge N_0$ 成立？\n\n$$G_k(N)>R_k(N)-C$$",
+          "title": "埃尔德什关于无等差数列子集两种极值相差有界的猜想",
+          "value": "若加性差距有界，就能对每个固定长度控制最坏情形造成的绝对损失。"
+        }
+      }
+    }
+  }
 }
